@@ -1,0 +1,3 @@
+ALTER TABLE agents ADD COLUMN IF NOT EXISTS wallet_monad TEXT;
+
+ALTER TABLE rose_sends ADD COLUMN IF NOT EXISTS monad_nft_tx TEXT;
